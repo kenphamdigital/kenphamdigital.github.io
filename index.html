@@ -1,589 +1,589 @@
 <!DOCTYPE html>
-<html lang="vi" class="scroll-smooth">
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phạm Thanh Lưỡng | Marketing Strategist & Creative Director</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
-    <!-- FontAwesome icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                    },
-                    colors: {
-                        darkBg: '#09090b',
-                        cardBg: '#121216',
-                        cardHover: '#1a1a20',
-                        brandRed: '#ef4444',
-                        brandRedDark: '#dc2626',
-                        borderDark: '#22222a',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #09090b;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #27272a;
-            border-radius: 3px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #ef4444;
-        }
-        
-        /* Grid Lines Background Effect */
-        .bg-grid-pattern {
-            background-size: 40px 40px;
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phạm Thanh Lưỡng | Chuyên Gia Facebook Ads Thực Chiến Cho Cửa Hàng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --bg-main: #0f1115;
+      --bg-card: #181b20;
+      --bg-input: #22262e;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --zalo: #0068ff;
+      --mess: #0084ff;
+      --call: #10b981;
+      --border: #2a2f3a;
+    }
 
-        /* Watermark Background Text */
-        .watermark-text {
-            font-size: clamp(4rem, 15vw, 14rem);
-            font-weight: 900;
-            color: rgba(239, 68, 68, 0.04);
-            letter-spacing: 0.05em;
-            user-select: none;
-            pointer-events: none;
-            line-height: 1;
-        }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-        .vertical-text {
-            writing-mode: vertical-rl;
-            transform: rotate(180deg);
-        }
-    </style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.55;
+      padding-bottom: 80px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Header & Hero */
+    header {
+      padding: 40px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    .location-tag {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: #d1d5db;
+      margin-bottom: 22px;
+    }
+
+    .location-tag i {
+      color: #10b981;
+    }
+
+    /* Quick Contact Buttons */
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+
+    .btn:active { transform: scale(0.98); }
+    .btn:hover { opacity: 0.92; }
+    .btn-zalo { background-color: var(--zalo); }
+    .btn-mess { background-color: var(--mess); }
+    .btn-call { background-color: var(--call); }
+    .btn-primary { background-color: var(--accent); width: 100%; padding: 13px; font-size: 1rem; }
+
+    /* Sections */
+    section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2 i {
+      color: var(--accent);
+      font-size: 1.1rem;
+    }
+
+    /* Grid Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Case Studies */
+    .case-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .case-item:last-child { margin-bottom: 0; }
+
+    .case-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .case-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+    }
+
+    .case-tag {
+      font-size: 0.78rem;
+      background: #262b36;
+      color: #93c5fd;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .case-details {
+      list-style: none;
+      font-size: 0.9rem;
+      color: #d1d5db;
+    }
+
+    .case-details li {
+      margin-bottom: 6px;
+    }
+
+    .case-details strong {
+      color: #fff;
+    }
+
+    .highlight-result {
+      color: #34d399;
+      font-weight: 600;
+    }
+
+    /* Process */
+    .process-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .step-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .step-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #60a5fa;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .step-box h4 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+
+    .step-box p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Form */
+    .form-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: #d1d5db;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    /* Floating Bottom Bar on Mobile */
+    .floating-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(24, 27, 32, 0.95);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      z-index: 999;
+    }
+
+    .floating-bar .btn {
+      flex: 1;
+      max-width: 180px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+
+    /* Toast Notification (Green) */
+    #toast {
+      visibility: hidden;
+      min-width: 280px;
+      background-color: #16a34a;
+      color: #fff;
+      text-align: center;
+      border-radius: 8px;
+      padding: 14px 20px;
+      position: fixed;
+      z-index: 1000;
+      right: 20px;
+      bottom: 75px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      opacity: 0;
+      transition: opacity 0.3s, visibility 0.3s;
+    }
+
+    #toast.show {
+      visibility: visible;
+      opacity: 1;
+    }
+  </style>
 </head>
-<body class="bg-darkBg text-slate-200 font-sans antialiased selection:bg-brandRed selection:text-white relative min-h-screen bg-grid-pattern pb-24">
+<body>
 
-    <!-- Large Background Title Watermark -->
-    <div class="absolute top-12 left-1/2 -translate-x-1/2 z-0 overflow-hidden w-full text-center">
-        <h1 class="watermark-text uppercase tracking-widest">PORTFOLIO</h1>
+<div class="container">
+  <!-- HERO -->
+  <header>
+    <span class="badge">7 Năm Kinh Nghiệm Thực Chiến Facebook Ads</span>
+    <h1>Phạm Thanh Lưỡng</h1>
+    <p class="subtitle">Giúp Cửa Hàng & Hộ Kinh Doanh có khách nhắn tin, đặt hàng đều đặn mỗi ngày. Chi phí minh bạch – Làm việc thực tế – Không vẽ vời thuật ngữ.</p>
+    
+    <div class="location-tag">
+      <i class="fa-solid fa-location-dot"></i>
+      <span>Làm việc trực tiếp tại Bắc Giang (cũ) / Bắc Ninh (mới) & Nhận Freelance toàn quốc</span>
     </div>
 
-    <!-- Navigation Bar -->
-    <header class="relative z-40 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-4">
-        <div class="flex items-center justify-between border-b border-borderDark/60 pb-4">
-            <a href="#" class="flex items-center space-x-2 group">
-                <span class="w-3 h-3 bg-brandRed rounded-full animate-ping"></span>
-                <span class="font-bold text-lg text-white tracking-wider group-hover:text-brandRed transition-colors uppercase">P. T. Lưỡng</span>
-            </a>
-            
-            <nav class="hidden md:flex items-center space-x-6 text-xs uppercase tracking-widest font-semibold text-slate-400">
-                <a href="#about" class="hover:text-brandRed transition-colors">Lĩnh Vực</a>
-                <a href="#skills" class="hover:text-brandRed transition-colors">Kỹ Năng</a>
-                <a href="#projects" class="hover:text-brandRed transition-colors">Công Việc</a>
-            </nav>
+    <div class="contact-bar">
+      <a href="#" id="link-zalo" target="_blank" class="btn btn-zalo">
+        <i class="fa-solid fa-comments"></i> Nhắn Zalo
+      </a>
+      <a href="#" id="link-mess" target="_blank" class="btn btn-mess">
+        <i class="fa-brands fa-facebook-messenger"></i> Messenger
+      </a>
+      <a href="#" id="link-call" class="btn btn-call">
+        <i class="fa-solid fa-phone"></i> Gọi trực tiếp
+      </a>
+    </div>
+  </header>
+
+  <!-- NGÀNH HÀNG THẾ MẠNH -->
+  <section>
+    <h2><i class="fa-solid fa-store"></i> Kinh Nghiệm Đa Ngành Thực Tế</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Ăn Uống & Bánh Sinh Nhật</h3>
+        <p>Chạy tiếp cận & tin nhắn khoanh vùng bán kính quanh quán (1–5km). Đánh đúng khung giờ vàng để kéo khách ghé quán hoặc đặt ship ngay.</p>
+      </div>
+      <div class="card">
+        <h3>Thời Trang & Đồ Gia Dụng</h3>
+        <p>Chạy tin nhắn & chuyển đổi. Biết cách test mẫu nhanh, vít ngân sách khi gặp hàng hot, hạn chế tin nhắn rác và tối ưu tỷ lệ chốt đơn.</p>
+      </div>
+      <div class="card">
+        <h3>Xe Máy & Hàng Giá Trị Cao</h3>
+        <p>Chạy thu hút khách có nhu cầu mua thật quanh khu vực, lọc khách hỏi dạo, phối hợp tư vấn để khách để lại SĐT và ra cửa hàng xem trực tiếp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section>
+    <h2><i class="fa-solid fa-chart-line"></i> Kết Quả Thực Tế Đã Triển Khai</h2>
+    
+    <div class="case-item">
+      <div class="case-header">
+        <span class="case-title">1. Tiệm Bánh Sinh Nhật & Đồ Ăn Vặt</span>
+        <span class="case-tag">Mục tiêu: Tin nhắn & Tiếp cận khu vực</span>
+      </div>
+      <ul class="case-details">
+        <li><strong>Bài toán:</strong> Tiệm mới mở ở khu vực huyện, ít người biết, ngày chỉ lác đác 2–3 đơn quen.</li>
+        <li><strong>Cách làm:</strong> Khoanh vùng bán kính 4km quanh tiệm, chạy bài giới thiệu các mẫu bánh hot trend kèm ưu đãi tặng nến/pháo, tập trung ngân sách vào khung giờ 9h–11h và 15h–18h.</li>
+        <li><strong>Kết quả:</strong> Ngân sách 150k/ngày thu về <span class="highlight-result">18–25 tin nhắn hỏi đặt bánh/ngày</span> (chi phí ~7.000đ/tin nhắn), doanh thu tăng gấp 3 lần sau 1 tháng.</li>
+      </ul>
+    </div>
+
+    <div class="case-item">
+      <div class="case-header">
+        <span class="case-title">2. Cửa Hàng Thời Trang & Đồ Gia Dụng</span>
+        <span class="case-tag">Mục tiêu: Tin nhắn & Chuyển đổi đơn hàng</span>
+      </div>
+      <ul class="case-details">
+        <li><strong>Bài toán:</strong> Tự chạy quảng cáo bị đắt, nhiều tin nhắn hỏi giá xong im lặng, tồn kho mẫu cũ.</li>
+        <li><strong>Cách làm:</strong> Cơ cấu lại nội dung bài đăng (quay video ngắn thực tế bằng điện thoại), tách nhóm test sản phẩm chủ lực và loại trừ tệp khách hay bom hàng.</li>
+        <li><strong>Kết quả:</strong> Giảm chi phí mỗi tin nhắn xuống <span class="highlight-result">14.000đ – 19.000đ</span>, duy trì đều 30–45 đơn/ngày với ngân sách 500k–700k/ngày.</li>
+      </ul>
+    </div>
+
+    <div class="case-item">
+      <div class="case-header">
+        <span class="case-title">3. Cửa Hàng Kinh Doanh Xe Máy</span>
+        <span class="case-tag">Mục tiêu: Tin nhắn & Khách ghé Showroom</span>
+      </div>
+      <ul class="case-details">
+        <li><strong>Bài toán:</strong> Cần kéo khách khu vực lân cận khu công nghiệp đến cửa hàng xem xe và làm thủ tục trả góp.</li>
+        <li><strong>Cách làm:</strong> Chạy quảng cáo bài viết báo giá lăn bánh minh bạch, hỗ trợ trả góp thủ tục nhanh, kết hợp hệ thống tự động báo tin nhắn về nhóm nhân viên tư vấn ngay lập tức.</li>
+        <li><strong>Kết quả:</strong> Thu về <span class="highlight-result">40–60 khách hỏi mua/ngày</span> (giá chỉ từ 10.000đ–15.000đ/tin nhắn), tăng rõ rệt lượng khách hẹn lịch ra cửa hàng.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CAM KẾT & QUY TRÌNH -->
+  <section>
+    <h2><i class="fa-solid fa-shield-halved"></i> Cam Kết Làm Việc Minh Bạch</h2>
+    <div class="process-list">
+      <div class="step-box">
+        <div class="step-num">Bước 01</div>
+        <h4>Xem Page Miễn Phí</h4>
+        <p>Kiểm tra Fanpage, sản phẩm và đối thủ khu vực của bạn trước khi nhận triển khai.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">Bước 02</div>
+        <h4>Tiền Chạy Minh Bạch</h4>
+        <p>Chạy trên tài khoản của khách, thẻ khách thanh toán thẳng cho Facebook. Tuyệt đối không ăn chặn ngân sách.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">Bước 03</div>
+        <h4>Hỗ Trợ Nội Dung</h4>
+        <p>Tư vấn cách chụp ảnh, quay clip điện thoại hút khách và viết bài bán hàng đúng tâm lý người mua.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">Bước 04</div>
+        <h4>Báo Cáo Dễ Hiểu</h4>
+        <p>Gửi số liệu tiền tiêu và số khách hỏi mua hàng ngày qua Zalo, nhìn là hiểu ngay.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM ĐĂNG KÝ TƯ VẤN -->
+  <section style="border-bottom: none;">
+    <h2><i class="fa-solid fa-paper-plane"></i> Nhận Tư Vấn & Khám Page Miễn Phí</h2>
+    <p class="subtitle" style="margin-bottom: 16px;">Để lại thông tin bên dưới, tôi sẽ xem qua Fanpage của bạn và gửi 3 góp ý giúp bài đăng hút khách hơn (hoàn toàn miễn phí).</p>
+    
+    <div class="form-box">
+      <form id="leadForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Tên của bạn *</label>
+            <input type="text" id="name" name="name" placeholder="VD: Anh Nam / Chị Lan" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Số điện thoại / Zalo *</label>
+            <input type="tel" id="phone" name="phone" placeholder="VD: 0987xxxxxx" required>
+          </div>
         </div>
-    </header>
 
-    <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 pt-2">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="business">Ngành hàng đang kinh doanh</label>
+            <select id="business" name="business">
+              <option value="Ăn uống / Bánh sinh nhật">Ăn uống / Bánh sinh nhật</option>
+              <option value="Thời trang / Mỹ phẩm">Thời trang / Mỹ phẩm</option>
+              <option value="Đồ gia dụng / Nội thất">Đồ gia dụng / Nội thất</option>
+              <option value="Xe máy / Điện máy">Xe máy / Điện máy</option>
+              <option value="Dịch vụ / Spa / Khác">Dịch vụ / Spa / Ngành khác</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fanpage">Link Fanpage (nếu có)</label>
+            <input type="text" id="fanpage" name="fanpage" placeholder="VD: fb.com/tiembanh...">
+          </div>
+        </div>
 
-        <!-- SECTION 1: HERO HEADER -->
-        <section id="about" class="pt-2">
-            <div class="flex flex-col md:flex-row items-start justify-between gap-6 border-b border-borderDark/60 pb-8">
-                <!-- Left Title Content -->
-                <div class="space-y-3 max-w-2xl">
-                    <p class="text-xs tracking-widest font-semibold text-slate-400 uppercase">Xin chào, mình là</p>
-                    <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white uppercase">
-                        Phạm Thanh Lưỡng
-                    </h1>
-                    <p class="text-xs sm:text-sm font-bold tracking-widest text-brandRed uppercase">
-                        MARKETING LEAD • BRAND STRATEGIST • CONTENT CREATOR
-                    </p>
-                    <div class="pt-1 text-xs text-slate-400 leading-relaxed font-normal space-y-2">
-                        <p>Đồng thời là <span class="text-white font-semibold">NGƯỜI SÁNG LẬP & GIÁM ĐỐC ĐIỀU HÀNH (CEO)</span> của chuỗi truyền thông sáng tạo & thương hiệu số. Hơn 6+ năm kinh nghiệm kiến tạo chiến lược truyền thông toàn diện, định hình thông điệp thương hiệu và tối ưu tỷ lệ chuyển đổi.</p>
-                        <div class="inline-flex items-center space-x-2 text-slate-300 font-medium bg-cardBg px-3 py-1.5 rounded border border-borderDark">
-                            <i class="fa-solid fa-location-dot text-brandRed text-xs"></i>
-                            <span class="text-[11px]">Làm việc tại <strong class="text-white">Bắc Giang cũ (Bắc Ninh)</strong>, <strong class="text-white">Freelancer toàn quốc</strong></span>
-                        </div>
-                    </div>
-                </div>
+        <div class="form-group">
+          <label for="note">Vấn đề cửa hàng đang gặp phải</label>
+          <textarea id="note" name="note" rows="3" placeholder="VD: Muốn chạy quanh khu vực quán, từng tự chạy nhưng ít khách..."></textarea>
+        </div>
 
-                <!-- Right Avatar Image Box -->
-                <div class="relative shrink-0 mx-auto md:mx-0">
-                    <div class="w-44 h-52 sm:w-52 sm:h-64 rounded-lg overflow-hidden border-2 border-borderDark bg-cardBg p-1 shadow-2xl relative group">
-                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Phạm Thanh Lưỡng" class="w-full h-full object-cover rounded grayscale contrast-125 group-hover:grayscale-0 transition-all duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-transparent to-transparent opacity-80"></div>
-                        <div class="absolute bottom-3 left-3 right-3 text-center">
-                            <span class="text-[10px] uppercase tracking-widest font-mono text-brandRed bg-darkBg/90 px-2 py-1 rounded border border-brandRed/30 block">Marketing Director</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 2: LĨNH VỰC HOẠT ĐỘNG & KỸ NĂNG CÔNG CỤ -->
-        <section id="skills" class="grid grid-cols-1 lg:grid-cols-12 gap-8 border-b border-borderDark/60 pb-10">
-            
-            <!-- Column 1: Lĩnh vực hoạt động (01 - 05) -->
-            <div class="lg:col-span-6 space-y-4">
-                <h2 class="text-sm font-bold tracking-widest text-brandRed uppercase flex items-center space-x-2">
-                    <span class="w-2 h-2 bg-brandRed"></span>
-                    <span>Kinh Nghiệm Làm Việc</span>
-                </h2>
-
-                <div class="space-y-3">
-                    <!-- Item 01 -->
-                    <div class="flex items-start space-x-4 p-3 rounded-lg border border-borderDark/40 hover:border-brandRed/40 bg-cardBg/40 hover:bg-cardBg transition-all">
-                        <span class="text-2xl font-black font-mono text-brandRed">01</span>
-                        <div>
-                            <h3 class="text-sm font-bold text-white uppercase tracking-wider">CHIẾN LƯỢC DIGITAL MARKETING</h3>
-                            <p class="text-xs text-slate-400 mt-0.5">Lập kế hoạch tổng thể, định vị thương hiệu & phễu chuyển đổi đa kênh.</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 02 -->
-                    <div class="flex items-start space-x-4 p-3 rounded-lg border border-borderDark/40 hover:border-brandRed/40 bg-cardBg/40 hover:bg-cardBg transition-all">
-                        <span class="text-2xl font-black font-mono text-brandRed">02</span>
-                        <div>
-                            <h3 class="text-sm font-bold text-white uppercase tracking-wider">BRAND STORYTELLING & CONTENT</h3>
-                            <p class="text-xs text-slate-400 mt-0.5">Sáng tạo kịch bản, sản xuất nội dung viral & thông điệp chạm cảm xúc.</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 03 -->
-                    <div class="flex items-start space-x-4 p-3 rounded-lg border border-borderDark/40 hover:border-brandRed/40 bg-cardBg/40 hover:bg-cardBg transition-all">
-                        <span class="text-2xl font-black font-mono text-brandRed">03</span>
-                        <div>
-                            <h3 class="text-sm font-bold text-white uppercase tracking-wider">TĂNG TRƯỞNG ORGANIC & SEO HUB</h3>
-                            <p class="text-xs text-slate-400 mt-0.5">Xây dựng Topic Cluster, Inbound Marketing & tối ưu thứ hạng tìm kiếm.</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 04 -->
-                    <div class="flex items-start space-x-4 p-3 rounded-lg border border-borderDark/40 hover:border-brandRed/40 bg-cardBg/40 hover:bg-cardBg transition-all">
-                        <span class="text-2xl font-black font-mono text-brandRed">04</span>
-                        <div>
-                            <h3 class="text-sm font-bold text-white uppercase tracking-wider">QUẢN TRỊ KÊNH & KOC / KOLs</h3>
-                            <p class="text-xs text-slate-400 mt-0.5">Kết nối mạng lưới Influencer, Briefing & vận hành chiến dịch Booking lớn.</p>
-                        </div>
-                    </div>
-
-                    <!-- Item 05 -->
-                    <div class="flex items-start space-x-4 p-3 rounded-lg border border-borderDark/40 hover:border-brandRed/40 bg-cardBg/40 hover:bg-cardBg transition-all">
-                        <span class="text-2xl font-black font-mono text-brandRed">05</span>
-                        <div>
-                            <h3 class="text-sm font-bold text-white uppercase tracking-wider">CAMPAIGN & EVENT DIRECTION</h3>
-                            <p class="text-xs text-slate-400 mt-0.5">Tổ chức sự kiện ra mắt thương hiệu (Activation) & sản phẩm toàn quốc.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Column 2: Kỹ năng & Công cụ Grid -->
-            <div class="lg:col-span-6 space-y-4">
-                <h2 class="text-sm font-bold tracking-widest text-brandRed uppercase flex items-center space-x-2">
-                    <span class="w-2 h-2 bg-brandRed"></span>
-                    <span>Kỹ Năng & Công Cụ</span>
-                </h2>
-
-                <!-- 2-Column Tools Grid matching image style -->
-                <div class="grid grid-cols-2 gap-3 text-xs">
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-brands fa-facebook text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">META ADS MANAGER</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-solid fa-chart-pie text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">GOOGLE ANALYTICS 4</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-brands fa-tiktok text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">TIKTOK ADS & SHOP</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-solid fa-pen-nib text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">COPYWRITING & PR</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-solid fa-palette text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">CANVA & PHOTOSHOP</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-solid fa-video text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">CAPCUT & PREMIERE</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-solid fa-note-sticky text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">NOTION & TRELLO</span>
-                    </div>
-                    <div class="p-3 bg-cardBg border border-borderDark rounded flex items-center space-x-3 hover:border-slate-600 transition-colors">
-                        <i class="fa-solid fa-envelope text-brandRed text-base"></i>
-                        <span class="font-semibold text-slate-300">HUBSPOT & EMAIL AUTOMATION</span>
-                    </div>
-                </div>
-
-                <!-- Featured Highlight Red Box -->
-                <div class="p-4 rounded border-2 border-brandRed bg-brandRed/10 space-y-2">
-                    <div class="flex items-center space-x-2 text-brandRed font-bold text-xs uppercase tracking-wider">
-                        <i class="fa-solid fa-trophy"></i>
-                        <span>Dự Án Tiêu Biểu Nổi Bật</span>
-                    </div>
-                    <p class="text-xs text-slate-300 leading-relaxed">
-                        Điều hành thành công chiến dịch ra mắt thương hiệu FMCG toàn quốc với <span class="text-white font-bold">2.5M+ lượt tiếp cận (Reach)</span> và hơn <span class="text-white font-bold">150,000+ Lead tiềm năng</span> thu về chỉ sau 60 ngày.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION 3: CÔNG VIỆC / PORTFOLIO GRID SHOWCASE -->
-        <section id="projects" class="space-y-4 border-b border-borderDark/60 pb-10">
-            <div class="flex items-center justify-between">
-                <h2 class="text-sm font-bold tracking-widest text-white uppercase flex items-center space-x-2">
-                    <span class="w-2 h-2 bg-brandRed"></span>
-                    <span>CÔNG VIỆC / DỰ ÁN</span>
-                </h2>
-                <a href="#projects" class="text-xs font-semibold text-slate-400 hover:text-brandRed uppercase tracking-wider transition-colors">
-                    Xem tất cả <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i>
-                </a>
-            </div>
-
-            <!-- Asymmetric Grid based strictly on image structure -->
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
-                
-                <!-- Main Featured Project Card (Vertical Portrait Left) -->
-                <div onclick="openProjectModal(1)" class="md:col-span-6 glass-card bg-cardBg border border-borderDark hover:border-brandRed rounded-lg p-4 cursor-pointer group transition-all duration-300 relative overflow-hidden flex flex-col justify-between min-h-[360px]">
-                    <div class="relative w-full h-64 rounded overflow-hidden mb-4">
-                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80" alt="Brand Launch Campaign" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cardBg via-transparent to-transparent"></div>
-                        <span class="absolute top-3 left-3 bg-brandRed text-white text-[10px] uppercase font-mono px-2.5 py-1 rounded font-bold">
-                            BRAND CAMPAIGN
-                        </span>
-                    </div>
-
-                    <div class="space-y-2">
-                        <span class="text-[10px] font-mono text-slate-400 uppercase tracking-widest">TỪ NĂM 2023 - HỆ THỐNG F&B</span>
-                        <h3 class="text-lg font-bold text-white group-hover:text-brandRed transition-colors uppercase">
-                            Chiến Dịch Integrated Launch Chuỗi Cà Phê Specialty
-                        </h3>
-                        <p class="text-xs text-slate-400 line-clamp-2">
-                            Kế hoạch truyền thông Omnichannel kết hợp 50+ KOCs, PR báo chí và sự kiện Activation tạo tiếng vang lớn tại TPHCM.
-                        </p>
-                    </div>
-
-                    <div class="pt-4 flex items-center justify-between border-t border-borderDark/60 text-xs text-slate-400">
-                        <span>2.2M+ Reach Total</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square group-hover:text-brandRed transition-colors"></i>
-                    </div>
-                </div>
-
-                <!-- Right Sub-grid Projects -->
-                <div class="md:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    
-                    <!-- Sub-Project 1 -->
-                    <div onclick="openProjectModal(2)" class="bg-cardBg border border-borderDark hover:border-brandRed rounded-lg p-3 cursor-pointer group transition-all flex flex-col justify-between h-full">
-                        <div class="h-36 rounded overflow-hidden mb-3">
-                            <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=600&q=80" alt="SEO Growth" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0">
-                        </div>
-                        <div>
-                            <span class="text-[9px] font-mono text-brandRed uppercase">ORGANIC SEO • 2024</span>
-                            <h4 class="text-xs font-bold text-white group-hover:text-brandRed transition-colors uppercase mt-1">
-                                Tăng Trưởng Traffic Platform B2B SaaS
-                            </h4>
-                        </div>
-                        <div class="pt-2 text-[10px] text-slate-400 border-t border-borderDark/40 mt-3">
-                            450K Traffic / Tháng
-                        </div>
-                    </div>
-
-                    <!-- Sub-Project 2 -->
-                    <div onclick="openProjectModal(3)" class="bg-cardBg border border-borderDark hover:border-brandRed rounded-lg p-3 cursor-pointer group transition-all flex flex-col justify-between h-full">
-                        <div class="h-36 rounded overflow-hidden mb-3">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Content Strategy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0">
-                        </div>
-                        <div>
-                            <span class="text-[9px] font-mono text-brandRed uppercase">CONTENT & CVR • 2023</span>
-                            <h4 class="text-xs font-bold text-white group-hover:text-brandRed transition-colors uppercase mt-1">
-                                Tối Ưu Landing Page Mỹ Phẩm Phục Hồi
-                            </h4>
-                        </div>
-                        <div class="pt-2 text-[10px] text-slate-400 border-t border-borderDark/40 mt-3">
-                            CVR Tăng từ 1.8% ➔ 3.6%
-                        </div>
-                    </div>
-
-                    <!-- Sub-Project 3 (Wide Span) -->
-                    <div onclick="openProjectModal(4)" class="sm:col-span-2 bg-cardBg border border-borderDark hover:border-brandRed rounded-lg p-3 cursor-pointer group transition-all flex items-center space-x-4">
-                        <div class="w-28 h-24 rounded overflow-hidden shrink-0">
-                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=600&q=80" alt="Short Form Viral" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 grayscale group-hover:grayscale-0">
-                        </div>
-                        <div class="space-y-1">
-                            <span class="text-[9px] font-mono text-brandRed uppercase">SHORT-FORM VIRAL • TIKTOK</span>
-                            <h4 class="text-xs font-bold text-white group-hover:text-brandRed transition-colors uppercase">
-                                Chuỗi Video Ngắn Xây Kênh Thời Trang 250K Follows
-                            </h4>
-                            <p class="text-[11px] text-slate-400 line-clamp-2">
-                                Đạt hơn 18M+ views tự nhiên với các chủ đề công sở hài hước.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-        </section>
-
-        <!-- SECTION 5: FOOTER & SOCIAL LINKS -->
-        <footer class="pt-2 space-y-6">
-
-            <!-- Footer Quote & Action Buttons Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center border-t border-b border-borderDark/60 py-4">
-                <!-- Social Media Icons Left -->
-                <div class="flex items-center justify-center md:justify-start space-x-2 text-slate-400 text-sm">
-                    <a href="#" class="w-8 h-8 rounded bg-cardBg border border-borderDark flex items-center justify-center hover:text-brandRed hover:border-brandRed transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" class="w-8 h-8 rounded bg-cardBg border border-borderDark flex items-center justify-center hover:text-brandRed hover:border-brandRed transition-colors"><i class="fa-brands fa-tiktok"></i></a>
-                </div>
-
-                <!-- Center Quote -->
-                <div class="text-center font-semibold text-xs text-slate-300 italic">
-                    "SÁNG TẠO ĐỊNH HÌNH THƯƠNG HIỆU • CHIẾN LƯỢC TẠO NÊN TĂNG TRƯỞNG"
-                </div>
-
-                <!-- Action Contact Direct Buttons Right -->
-                <div class="flex items-center justify-center md:justify-end space-x-2">
-                    <a href="https://zalo.me/0359625078" target="_blank" class="px-3 py-1.5 rounded bg-cardBg border border-borderDark text-xs text-slate-200 hover:border-brandRed hover:text-brandRed transition-colors flex items-center space-x-1.5">
-                        <i class="fa-solid fa-comments text-brandRed"></i>
-                        <span>ZALO</span>
-                    </a>
-                    <a href="tel:0359625078" class="px-3 py-1.5 rounded bg-cardBg border border-borderDark text-xs text-slate-200 hover:border-brandRed hover:text-brandRed transition-colors flex items-center space-x-1.5">
-                        <i class="fa-solid fa-phone text-brandRed"></i>
-                        <span>0359.625.078</span>
-                    </a>
-                    <a href="mailto:luongpt.mkt@gmail.com" class="px-3 py-1.5 rounded bg-cardBg border border-borderDark text-xs text-slate-200 hover:border-brandRed hover:text-brandRed transition-colors flex items-center space-x-1.5">
-                        <i class="fa-solid fa-envelope text-brandRed"></i>
-                        <span>EMAIL</span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="text-center text-[10px] text-slate-600 font-mono">
-                Bản quyền © 2026 Phạm Thanh Lưỡng. Bảo lưu mọi quyền.
-            </div>
-        </footer>
-
-    </main>
-
-    <!-- FIXED STICKY CONTACT BUTTON AT THE BOTTOM OF THE PAGE VIEWPORT -->
-    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
-        <button onclick="toggleContactModal()" class="px-6 py-3 rounded-full bg-brandRed hover:bg-brandRedDark text-white font-extrabold text-xs uppercase tracking-widest shadow-2xl shadow-brandRed/40 border-2 border-white/20 hover:scale-105 active:scale-95 transition-all flex items-center space-x-2">
-            <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
-            <span>LIÊN HỆ NGAY</span>
-            <i class="fa-solid fa-paper-plane text-xs ml-1"></i>
+        <button type="submit" id="submitBtn" class="btn btn-primary">
+          <i class="fa-solid fa-check-circle"></i> Gửi Thông Tin Nhận Tư Vấn
         </button>
+      </form>
     </div>
+  </section>
+</div>
 
-    <!-- CONTACT MODAL POPUP -->
-    <div id="contact-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-cardBg border border-borderDark rounded-xl max-w-md w-full p-6 relative space-y-4 shadow-2xl">
-            <button onclick="toggleContactModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
-                <i class="fa-solid fa-xmark text-lg"></i>
-            </button>
-            <div class="space-y-1">
-                <span class="text-[10px] font-mono text-brandRed uppercase">GET IN TOUCH</span>
-                <h3 class="text-lg font-bold text-white uppercase">Gửi Lời Nhắn Cho Lưỡng</h3>
-            </div>
-            
-            <!-- Quick Contact Badges inside Modal -->
-            <div class="flex items-center space-x-2 pt-1 pb-2">
-                <a href="https://zalo.me/0359625078" target="_blank" class="flex-1 py-2 px-3 rounded bg-darkBg border border-borderDark hover:border-brandRed text-center text-xs text-slate-200 flex items-center justify-center space-x-2 transition-colors">
-                    <i class="fa-solid fa-comments text-brandRed"></i>
-                    <span>Chat Zalo</span>
-                </a>
-                <a href="tel:0359625078" class="flex-1 py-2 px-3 rounded bg-darkBg border border-borderDark hover:border-brandRed text-center text-xs text-slate-200 flex items-center justify-center space-x-2 transition-colors">
-                    <i class="fa-solid fa-phone text-brandRed"></i>
-                    <span>Gọi Điện</span>
-                </a>
-            </div>
-            
-            <form onsubmit="handleContactSubmit(event)" class="space-y-3 text-xs">
-                <div>
-                    <label class="block text-slate-400 mb-1">Họ và Tên *</label>
-                    <input type="text" required placeholder="Nguyễn Văn A" class="w-full px-3 py-2 bg-darkBg border border-borderDark rounded text-white focus:outline-none focus:border-brandRed">
-                </div>
-                <div>
-                    <label class="block text-slate-400 mb-1">Email Công Việc *</label>
-                    <input type="email" required placeholder="name@company.com" class="w-full px-3 py-2 bg-darkBg border border-borderDark rounded text-white focus:outline-none focus:border-brandRed">
-                </div>
-                <div>
-                    <label class="block text-slate-400 mb-1">Dịch Vụ Tư Vấn Quan Tâm</label>
-                    <select class="w-full px-3 py-2 bg-darkBg border border-borderDark rounded text-slate-300 focus:outline-none focus:border-brandRed">
-                        <option>Chiến lược Digital Marketing Tổng thể</option>
-                        <option>Sáng tạo Content & Storytelling Thương hiệu</option>
-                        <option>Chiến dịch Ra mắt sản phẩm (Launch Campaign)</option>
-                        <option>Tối ưu tỷ lệ chuyển đổi CVR / Landing Page</option>
-                    </select>
-                </div>
-                <div>
-                    <label class="block text-slate-400 mb-1">Nội dung yêu cầu *</label>
-                    <textarea rows="3" required placeholder="Mô tả vắn tắt mục tiêu của bạn..." class="w-full px-3 py-2 bg-darkBg border border-borderDark rounded text-white focus:outline-none focus:border-brandRed"></textarea>
-                </div>
-                <button type="submit" class="w-full py-3 rounded bg-brandRed hover:bg-brandRedDark text-white font-bold uppercase tracking-wider transition-all">
-                    Gửi Ngay
-                </button>
-            </form>
-        </div>
-    </div>
+<!-- THANH LIÊN HỆ NHANH CỐ ĐỊNH BÊN DƯỚI -->
+<div class="floating-bar">
+  <a href="#" id="float-zalo" target="_blank" class="btn btn-zalo">
+    <i class="fa-solid fa-comments"></i> Zalo
+  </a>
+  <a href="#" id="float-mess" target="_blank" class="btn btn-mess">
+    <i class="fa-brands fa-facebook-messenger"></i> Messenger
+  </a>
+  <a href="#" id="float-call" class="btn btn-call">
+    <i class="fa-solid fa-phone"></i> Gọi ngay
+  </a>
+</div>
 
-    <!-- PROJECT CASE STUDY MODAL POPUP -->
-    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-cardBg border border-borderDark rounded-xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 relative space-y-4 shadow-2xl">
-            <button onclick="closeProjectModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
-                <i class="fa-solid fa-xmark text-lg"></i>
-            </button>
-            <div id="project-modal-body" class="space-y-4">
-                <!-- Dynamic Content via JavaScript -->
-            </div>
-        </div>
-    </div>
+<!-- THÔNG BÁO XANH LÁ -->
+<div id="toast">Đã gửi thông tin thành công! Tôi sẽ liên hệ lại qua Zalo sớm nhất.</div>
 
-    <!-- TOAST NOTIFICATION -->
-    <div id="toast" class="fixed top-6 right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 bg-cardBg border border-emerald-500 px-4 py-3 rounded-lg shadow-2xl shadow-emerald-950/50 flex items-center space-x-3 text-xs text-white">
-        <div class="w-6 h-6 rounded-full bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center shrink-0">
-            <i class="fa-solid fa-check text-emerald-400 text-xs"></i>
-        </div>
-        <span id="toast-text" class="font-medium text-slate-200">Thông báo mặc định</span>
-    </div>
+<script>
+  // ==========================================
+  // CẤU HÌNH THÔNG TIN CÁ NHÂN CỦA BẠN TẠI ĐÂY
+  // ==========================================
+  const CONFIG = {
+    phone: "0987654321", // Thay bằng SĐT của bạn
+    zaloLink: "https://zalo.me/0987654321", // Thay bằng link Zalo của bạn
+    messLink: "https://m.me/username_facebook_cua_ban", // Thay bằng link Messenger của bạn
+    googleScriptURL: "DÁN_LINK_WEB_APP_GOOGLE_SCRIPT_CỦA_BẠN_VÀO_ĐÂY"
+  };
 
-    <script>
-        // Project Modal Data Store
-        const projectsData = {
-            1: {
-                title: "Chiến Dịch Integrated Launch Chuỗi Cà Phê Specialty",
-                client: "Hệ Thống Chuỗi Cà Phê • F&B",
-                challenge: "Thương hiệu F&B mới chưa có độ nhận diện tại TPHCM, thị trường cạnh tranh cực gay gắt.",
-                strategy: "Kết hợp Omnichannel Marketing, 50+ KOCs trải nghiệm thực tế, PR bài báo chí và sự kiện Activation Check-in nhận quà.",
-                results: [
-                    "Đạt hơn 2.2Triệu+ Lượt tiếp cận (Reach)",
-                    "180+ Clips UGC ngắn lan tỏa tự nhiên",
-                    "Đầy bàn liên tục trong 2 tuần khai trương đầu tiên"
-                ]
-            },
-            2: {
-                title: "Tăng Trưởng Organic Traffic Platform B2B SaaS",
-                client: "Nền Tảng Công Nghệ B2B",
-                challenge: "Chi phí Ads cao nhưng lượng Lead đăng ký dùng thử (Demo Lead) qua kênh tự nhiên chưa hiệu quả.",
-                strategy: "Nghiên cứu Topic Cluster chuyên sâu, xây dựng Hub tài liệu Ebook chuyên ngành và tối ưu chuẩn SEO On-page.",
-                results: [
-                    "Traffic tự nhiên đạt 450,000 lượt xem/tháng",
-                    "Top 3 hơn 120+ từ khóa chiến lược ngành Tech",
-                    "Số lượng Demo Leads tăng +220%"
-                ]
-            },
-            3: {
-                title: "Tối Ưu Landing Page & CVR Cho Mỹ Phẩm Phục Hồi",
-                client: "Dược Mỹ Phẩm E-commerce",
-                challenge: "Tỷ lệ thoát trang bán hàng cũ cao (75%) và CVR chỉ đạt 1.8%.",
-                strategy: "Viết lại cấu trúc Copywriting theo Insight nỗi đau khách hàng, thêm bằng chứng Bác sĩ kiểm chứng và tối ưu nút CTA Mobile.",
-                results: [
-                    "Tỷ lệ chuyển đổi đơn hàng CVR tăng gấp đôi (1.8% ➔ 3.6%)",
-                    "Thời gian xem trang (Time on Page) tăng 65%",
-                    "35% khách hàng tiếp tục đặt lại đơn hàng thứ 2"
-                ]
-            },
-            4: {
-                title: "Xây Kênh Video Ngắn Thời Trang 250K Follows",
-                client: "Fashion Retail Brand",
-                challenge: "Hình ảnh thương hiệu cũ, thiếu kết nối với tệp giới trẻ Gen Z.",
-                strategy: "Sản xuất chuỗi tình huống văn phòng hài hước ngắn (Short-form Video) lồng ghép sản phẩm tự nhiên.",
-                results: [
-                    "Đạt 250,000 Followers chỉ sau 60 ngày",
-                    "18M+ Tổng lượt xem Video tự nhiên",
-                    "1.2M+ Lượt thích và tương tác tích cực"
-                ]
-            }
-        };
+  // Gắn link tự động cho các nút liên hệ
+  document.getElementById("link-zalo").href = CONFIG.zaloLink;
+  document.getElementById("float-zalo").href = CONFIG.zaloLink;
+  document.getElementById("link-mess").href = CONFIG.messLink;
+  document.getElementById("float-mess").href = CONFIG.messLink;
+  document.getElementById("link-call").href = "tel:" + CONFIG.phone;
+  document.getElementById("float-call").href = "tel:" + CONFIG.phone;
 
-        // Contact Modal Trigger
-        function toggleContactModal() {
-            const modal = document.getElementById('contact-modal');
-            modal.classList.toggle('hidden');
-        }
+  // Hàm hiển thị thông báo màu xanh lá
+  function showToast(message) {
+    const toast = document.getElementById("toast");
+    toast.textContent = message;
+    toast.classList.add("show");
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 4000);
+  }
 
-        // Open Project Detail Modal
-        function openProjectModal(id) {
-            const project = projectsData[id];
-            if (!project) return;
+  // Xử lý gửi Form về Google Sheet
+  document.getElementById("leadForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    
+    const btn = document.getElementById("submitBtn");
+    const originalText = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang gửi...';
 
-            const modalBody = document.getElementById('project-modal-body');
-            const resultsHtml = project.results.map(r => `<li class="flex items-center text-xs text-brandRed font-bold"><i class="fa-solid fa-check-double mr-2"></i>${r}</li>`).join('');
+    const payload = {
+      name: document.getElementById("name").value.trim(),
+      phone: document.getElementById("phone").value.trim(),
+      business: document.getElementById("business").value,
+      fanpage: document.getElementById("fanpage").value.trim(),
+      note: document.getElementById("note").value.trim()
+    };
 
-            modalBody.innerHTML = `
-                <span class="text-[10px] font-mono text-brandRed uppercase tracking-widest">${project.client}</span>
-                <h3 class="text-xl font-bold text-white uppercase">${project.title}</h3>
-                
-                <div class="space-y-3 pt-2">
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-400 uppercase">Thách Thức Ban Đầu:</h4>
-                        <p class="text-xs text-slate-300 mt-1">${project.challenge}</p>
-                    </div>
+    fetch(CONFIG.googleScriptURL, {
+      method: "POST",
+      mode: "no-cors", // Tránh lỗi CORS khi gọi Google Apps Script từ GitHub Pages
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(() => {
+      showToast("Đã gửi thông tin thành công! Tôi sẽ liên hệ lại với bạn sớm.");
+      document.getElementById("leadForm").reset();
+    })
+    .catch((err) => {
+      alert("Có lỗi xảy ra, bạn vui lòng nhắn trực tiếp qua Zalo giúp mình nhé!");
+      console.error(err);
+    })
+    .finally(() => {
+      btn.disabled = false;
+      btn.innerHTML = originalText;
+    });
+  });
+</script>
 
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-400 uppercase">Giải Pháp & Chiến Lược:</h4>
-                        <p class="text-xs text-slate-300 mt-1">${project.strategy}</p>
-                    </div>
-
-                    <div class="p-3 bg-darkBg border border-borderDark rounded space-y-2">
-                        <h4 class="text-xs font-bold text-slate-300 uppercase">Kết Quả Định Lượng:</h4>
-                        <ul class="space-y-1">${resultsHtml}</ul>
-                    </div>
-                </div>
-            `;
-
-            document.getElementById('project-modal').classList.remove('hidden');
-        }
-
-        function closeProjectModal() {
-            document.getElementById('project-modal').classList.add('hidden');
-        }
-
-        // Handle Contact Form Submit
-        function handleContactSubmit(e) {
-            e.preventDefault();
-            toggleContactModal();
-            showToast('Cảm ơn bạn! Yêu cầu liên hệ đã gửi thành công.');
-            e.target.reset();
-        }
-
-        // Download Resource Notification
-        function downloadResource(name) {
-            showToast(`Đang chuẩn bị tải tài nguyên: ${name}`);
-        }
-
-        // Show Toast Notification
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            const toastText = document.getElementById('toast-text');
-            toastText.innerText = message;
-
-            toast.classList.remove('translate-x-full', 'opacity-0');
-            toast.classList.add('translate-x-0', 'opacity-100');
-
-            setTimeout(() => {
-                toast.classList.remove('translate-x-0', 'opacity-100');
-                toast.classList.add('translate-x-full', 'opacity-0');
-            }, 3000);
-        }
-    </script>
 </body>
 </html>
