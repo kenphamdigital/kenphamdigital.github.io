@@ -88,16 +88,6 @@ section{padding:56px 0 0}
 .ok{color:var(--green);font-weight:700}
 @media(max-width:720px){.case{grid-template-columns:1fr}.case .big{border-right:0;border-bottom:1px solid var(--line);padding:0 0 16px}}
 
-/* cost bars */
-.bars{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:6px}
-.bars h3{font-size:1rem;margin-bottom:4px}
-.bars p{font-size:.82rem;color:var(--muted);margin-bottom:16px}
-.row{display:grid;grid-template-columns:150px 1fr 110px;gap:14px;align-items:center;font-size:.85rem;margin-bottom:10px}
-.track{height:12px;background:#1f1f26;border-radius:99px;overflow:hidden}
-.fill{height:100%;background:linear-gradient(90deg,var(--red2),var(--red));border-radius:99px}
-.row em{font-style:normal;font-weight:700;text-align:right}
-@media(max-width:600px){.row{grid-template-columns:1fr 90px}.row .track{grid-column:1/-1;order:3}}
-
 /* process */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}
 .step{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:12px;padding:20px}
@@ -128,7 +118,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:24px 0;display:f
 /* floating bar */
 .float{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(18,18,22,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px;display:flex;justify-content:center;gap:10px}
 .float .btn{flex:1;max-width:190px;padding:10px 12px;font-size:.86rem}
-#toast{position:fixed;right:20px;bottom:84px;z-index:60;background:#16a34a;color:#fff;padding:14px 20px;border-radius:10px;font-size:.9rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;max-width:calc(100% - 40px)}
+#toast{position:fixed;right:20px;bottom:84px;z-index:200;background:#16a34a;color:#fff;padding:14px 20px;border-radius:10px;font-size:.9rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;max-width:calc(100% - 40px)}
 #toast.show{opacity:1;visibility:visible}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -223,13 +213,6 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:24px 0;display:f
       </div>
     </article>
 
-    <div class="bars">
-      <h3>So sánh chi phí mỗi tin nhắn theo ngành</h3>
-      <p>Mức cao nhất trong từng case; thanh càng ngắn càng rẻ.</p>
-      <div class="row"><span>Tiệm bánh</span><div class="track"><div class="fill" style="width:37%"></div></div><em>~7.000đ</em></div>
-      <div class="row"><span>Xe máy</span><div class="track"><div class="fill" style="width:79%"></div></div><em>10–15.000đ</em></div>
-      <div class="row"><span>Thời trang &amp; gia dụng</span><div class="track"><div class="fill" style="width:100%"></div></div><em>14–19.000đ</em></div>
-    </div>
   </section>
 
   <!-- QUY TRÌNH -->
@@ -317,12 +300,15 @@ function showToast(msg){
 document.getElementById("leadForm").addEventListener("submit", function(e){
   e.preventDefault();
   const btn = document.getElementById("submitBtn"), old = btn.innerHTML;
+  const payload = {
+    name: document.getElementById("name").value.trim(),
+    phone: document.getElementById("phone").value.trim(),
+    business: document.getElementById("business").value,
+    fanpage: document.getElementById("fanpage").value.trim(),
+    note: document.getElementById("note").value.trim()
+  };
   btn.disabled = true;
   btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang gửi...';
-  const payload = {
-    name: name.value.trim(), phone: phone.value.trim(), business: business.value,
-    fanpage: fanpage.value.trim(), note: note.value.trim()
-  };
   fetch(CONFIG.googleScriptURL, {
     method: "POST", mode: "no-cors",
     headers: {"Content-Type": "application/json"},
