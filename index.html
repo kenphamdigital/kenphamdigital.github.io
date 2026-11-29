@@ -1,589 +1,337 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phạm Thanh Lưỡng | Chuyên Gia Facebook Ads Thực Chiến Cho Cửa Hàng</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <style>
-    :root {
-      --bg-main: #0f1115;
-      --bg-card: #181b20;
-      --bg-input: #22262e;
-      --text-main: #f3f4f6;
-      --text-muted: #9ca3af;
-      --accent: #3b82f6;
-      --accent-hover: #2563eb;
-      --zalo: #0068ff;
-      --mess: #0084ff;
-      --call: #10b981;
-      --border: #2a2f3a;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phạm Thanh Lưỡng | Chuyên gia Facebook Ads thực chiến cho cửa hàng</title>
+<meta name="description" content="7 năm chạy Facebook Ads thực chiến cho tiệm bánh, thời trang, xe máy. Chi phí minh bạch, chạy trên tài khoản của khách. Làm việc tại Bắc Ninh (Bắc Giang cũ) và nhận freelance toàn quốc.">
+<meta property="og:title" content="Phạm Thanh Lưỡng | Chuyên gia Facebook Ads thực chiến">
+<meta property="og:description" content="Giúp cửa hàng có khách nhắn tin, đặt hàng đều mỗi ngày. Khám page miễn phí.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --bg:#09090b; --card:#121216; --card2:#1a1a20; --line:#24242c;
+  --text:#f4f4f5; --muted:#a1a1aa; --red:#ef4444; --red2:#dc2626;
+  --green:#34d399; --zalo:#0068ff; --mess:#0084ff; --call:#10b981;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-bottom:84px;
+  background-image:linear-gradient(to right,rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.03) 1px,transparent 1px);background-size:40px 40px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+/* nav */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.logo i{width:10px;height:10px;background:var(--red);border-radius:50%;display:block}
+.nav nav{display:flex;gap:22px;font-size:.85rem;font-weight:600;color:var(--muted)}
+.nav nav a:hover{color:var(--red)}
+@media(max-width:640px){.nav nav{display:none}}
 
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: var(--bg-main);
-      color: var(--text-main);
-      line-height: 1.55;
-      padding-bottom: 80px;
-    }
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 250px;gap:40px;align-items:center;padding:56px 0 40px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(239,68,68,.12);color:#fca5a5;border:1px solid rgba(239,68,68,.3);font-size:.8rem;font-weight:600;padding:5px 12px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+.role{color:var(--red);font-weight:700;margin:12px 0 16px;font-size:1.05rem}
+.lead{color:var(--muted);max-width:560px;font-size:1.02rem}
+.loc{display:inline-flex;gap:8px;align-items:center;margin:20px 0 24px;font-size:.88rem;color:#d4d4d8;background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:8px}
+.loc i{color:var(--red)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:8px;font-weight:700;font-size:.92rem;color:#fff;border:0;cursor:pointer;font-family:inherit;transition:transform .1s,opacity .2s}
+.btn:hover{opacity:.9}.btn:active{transform:scale(.98)}
+.b-zalo{background:var(--zalo)}.b-mess{background:var(--mess)}.b-call{background:var(--call)}.b-red{background:var(--red)}.b-red:hover{background:var(--red2)}
 
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 0 18px;
-    }
+.avatar{width:100%;aspect-ratio:4/5;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:6px;position:relative}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}
+.avatar .ph{display:none;position:absolute;inset:6px;border-radius:10px;background:linear-gradient(145deg,#1f1f27,#121216);align-items:center;justify-content:center;font-size:4.5rem;font-weight:800;color:var(--red)}
+.avatar .tag{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);white-space:nowrap;background:var(--red);font-size:.78rem;font-weight:700;padding:6px 14px;border-radius:99px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.avatar{max-width:220px;order:-1}}
 
-    /* Header & Hero */
-    header {
-      padding: 40px 0 28px;
-      border-bottom: 1px solid var(--border);
-    }
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.stat{padding:22px 18px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:2rem;font-weight:800;line-height:1.1}
+.stat b em{font-style:normal;color:var(--red)}
+.stat span{font-size:.82rem;color:var(--muted)}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 
-    .badge {
-      display: inline-block;
-      background: rgba(59, 130, 246, 0.15);
-      color: #60a5fa;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 20px;
-      margin-bottom: 14px;
-    }
+/* sections */
+section{padding:56px 0 0}
+.h2{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.h2 h2{font-size:1.5rem;font-weight:800;letter-spacing:-.01em}
+.h2 i{color:var(--red)}
+.sub{color:var(--muted);margin:-10px 0 22px;max-width:620px;font-size:.95rem}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;transition:border-color .2s}
+.card:hover{border-color:rgba(239,68,68,.5)}
+.card .ic{width:42px;height:42px;border-radius:10px;background:rgba(239,68,68,.12);color:var(--red);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.card h3{font-size:1.02rem;margin-bottom:6px}
+.card p{font-size:.88rem;color:var(--muted)}
 
-    h1 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      line-height: 1.25;
-      margin-bottom: 12px;
-    }
+/* cases */
+.case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:16px;display:grid;grid-template-columns:200px 1fr;gap:28px}
+.case .big{border-right:1px solid var(--line);padding-right:24px}
+.big small{display:block;color:var(--muted);font-size:.78rem;margin-bottom:4px}
+.big b{font-size:2.5rem;font-weight:800;color:var(--green);line-height:1}
+.big span{display:block;color:var(--muted);font-size:.82rem;margin-top:6px}
+.case h3{font-size:1.15rem;margin-bottom:4px}
+.chip{display:inline-block;font-size:.75rem;color:#fca5a5;background:rgba(239,68,68,.1);padding:3px 10px;border-radius:6px;margin-bottom:14px}
+.case ul{list-style:none;font-size:.9rem;color:#d4d4d8;display:grid;gap:8px}
+.case li strong{color:#fff}
+.ok{color:var(--green);font-weight:700}
+@media(max-width:720px){.case{grid-template-columns:1fr}.case .big{border-right:0;border-bottom:1px solid var(--line);padding:0 0 16px}}
 
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 1rem;
-      margin-bottom: 18px;
-    }
+/* cost bars */
+.bars{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:6px}
+.bars h3{font-size:1rem;margin-bottom:4px}
+.bars p{font-size:.82rem;color:var(--muted);margin-bottom:16px}
+.row{display:grid;grid-template-columns:150px 1fr 110px;gap:14px;align-items:center;font-size:.85rem;margin-bottom:10px}
+.track{height:12px;background:#1f1f26;border-radius:99px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--red2),var(--red));border-radius:99px}
+.row em{font-style:normal;font-weight:700;text-align:right}
+@media(max-width:600px){.row{grid-template-columns:1fr 90px}.row .track{grid-column:1/-1;order:3}}
 
-    .location-tag {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.9rem;
-      color: #d1d5db;
-      margin-bottom: 22px;
-    }
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:12px;padding:20px}
+.step::before{counter-increment:s;content:"Bước " counter(s);font-size:.78rem;font-weight:700;color:var(--red)}
+.step h3{font-size:1rem;margin:4px 0 6px}
+.step p{font-size:.86rem;color:var(--muted)}
 
-    .location-tag i {
-      color: #10b981;
-    }
+/* tools */
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tool{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:8px;font-size:.88rem;font-weight:600}
+.tool i{color:var(--red)}
 
-    /* Quick Contact Buttons */
-    .contact-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+/* form */
+.formbox{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px}
+.formbox h2{font-size:1.5rem;font-weight:800;margin-bottom:10px}
+.formbox ul{list-style:none;margin-top:18px;display:grid;gap:10px;font-size:.9rem;color:#d4d4d8}
+.formbox li i{color:var(--green);margin-right:8px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg{margin-bottom:14px}
+label{display:block;font-size:.82rem;color:#d4d4d8;margin-bottom:6px;font-weight:600}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:11px 12px;color:#fff;font-family:inherit;font-size:.92rem}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+.full{width:100%;padding:14px}
+@media(max-width:820px){.formbox{grid-template-columns:1fr;padding:22px}.fr{grid-template-columns:1fr}}
 
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      color: #fff;
-      border: none;
-      cursor: pointer;
-      transition: opacity 0.2s, transform 0.1s;
-    }
+footer{margin-top:56px;border-top:1px solid var(--line);padding:24px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.8rem;color:var(--muted)}
 
-    .btn:active { transform: scale(0.98); }
-    .btn:hover { opacity: 0.92; }
-    .btn-zalo { background-color: var(--zalo); }
-    .btn-mess { background-color: var(--mess); }
-    .btn-call { background-color: var(--call); }
-    .btn-primary { background-color: var(--accent); width: 100%; padding: 13px; font-size: 1rem; }
-
-    /* Sections */
-    section {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    h2 {
-      font-size: 1.25rem;
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    h2 i {
-      color: var(--accent);
-      font-size: 1.1rem;
-    }
-
-    /* Grid Cards */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-    }
-
-    .card h3 {
-      font-size: 1rem;
-      margin-bottom: 8px;
-      color: #fff;
-    }
-
-    .card p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    /* Case Studies */
-    .case-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 18px;
-      margin-bottom: 14px;
-    }
-
-    .case-item:last-child { margin-bottom: 0; }
-
-    .case-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .case-title {
-      font-weight: 700;
-      font-size: 1.02rem;
-    }
-
-    .case-tag {
-      font-size: 0.78rem;
-      background: #262b36;
-      color: #93c5fd;
-      padding: 3px 10px;
-      border-radius: 6px;
-    }
-
-    .case-details {
-      list-style: none;
-      font-size: 0.9rem;
-      color: #d1d5db;
-    }
-
-    .case-details li {
-      margin-bottom: 6px;
-    }
-
-    .case-details strong {
-      color: #fff;
-    }
-
-    .highlight-result {
-      color: #34d399;
-      font-weight: 600;
-    }
-
-    /* Process */
-    .process-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 12px;
-    }
-
-    .step-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px;
-    }
-
-    .step-num {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #60a5fa;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .step-box h4 {
-      font-size: 0.95rem;
-      margin-bottom: 6px;
-    }
-
-    .step-box p {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-
-    /* Form */
-    .form-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-    }
-
-    .form-group {
-      margin-bottom: 14px;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    @media (max-width: 600px) {
-      .form-row { grid-template-columns: 1fr; }
-    }
-
-    label {
-      display: block;
-      font-size: 0.85rem;
-      color: #d1d5db;
-      margin-bottom: 6px;
-      font-weight: 500;
-    }
-
-    input, select, textarea {
-      width: 100%;
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      color: #fff;
-      font-family: inherit;
-      font-size: 0.92rem;
-    }
-
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
-
-    /* Floating Bottom Bar on Mobile */
-    .floating-bar {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: rgba(24, 27, 32, 0.95);
-      backdrop-filter: blur(8px);
-      border-top: 1px solid var(--border);
-      padding: 10px 16px;
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      z-index: 999;
-    }
-
-    .floating-bar .btn {
-      flex: 1;
-      max-width: 180px;
-      padding: 10px 12px;
-      font-size: 0.88rem;
-    }
-
-    /* Toast Notification (Green) */
-    #toast {
-      visibility: hidden;
-      min-width: 280px;
-      background-color: #16a34a;
-      color: #fff;
-      text-align: center;
-      border-radius: 8px;
-      padding: 14px 20px;
-      position: fixed;
-      z-index: 1000;
-      right: 20px;
-      bottom: 75px;
-      font-size: 0.92rem;
-      font-weight: 500;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-      opacity: 0;
-      transition: opacity 0.3s, visibility 0.3s;
-    }
-
-    #toast.show {
-      visibility: visible;
-      opacity: 1;
-    }
-  </style>
+/* floating bar */
+.float{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(18,18,22,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px;display:flex;justify-content:center;gap:10px}
+.float .btn{flex:1;max-width:190px;padding:10px 12px;font-size:.86rem}
+#toast{position:fixed;right:20px;bottom:84px;z-index:60;background:#16a34a;color:#fff;padding:14px 20px;border-radius:10px;font-size:.9rem;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;max-width:calc(100% - 40px)}
+#toast.show{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
+<div class="wrap">
 
-<div class="container">
+  <div class="nav">
+    <a href="#" class="logo"><i></i>PHẠM THANH LƯỠNG</a>
+    <nav><a href="#nganh">Ngành hàng</a><a href="#ketqua">Kết quả</a><a href="#quytrinh">Cách làm việc</a><a href="#tuvan">Tư vấn miễn phí</a></nav>
+  </div>
+
   <!-- HERO -->
-  <header>
-    <span class="badge">7 Năm Kinh Nghiệm Thực Chiến Facebook Ads</span>
-    <h1>Phạm Thanh Lưỡng</h1>
-    <p class="subtitle">Giúp Cửa Hàng & Hộ Kinh Doanh có khách nhắn tin, đặt hàng đều đặn mỗi ngày. Chi phí minh bạch – Làm việc thực tế – Không vẽ vời thuật ngữ.</p>
-    
-    <div class="location-tag">
-      <i class="fa-solid fa-location-dot"></i>
-      <span>Làm việc trực tiếp tại Bắc Giang (cũ) / Bắc Ninh (mới) & Nhận Freelance toàn quốc</span>
+  <header class="hero">
+    <div>
+      <span class="pill"><i class="fa-solid fa-circle-check"></i> 7 năm chạy Facebook Ads thực chiến</span>
+      <h1>Phạm Thanh Lưỡng</h1>
+      <p class="role">Chuyên gia Facebook Ads cho cửa hàng &amp; hộ kinh doanh</p>
+      <p class="lead">Giúp cửa hàng có khách nhắn tin, đặt hàng đều đặn mỗi ngày. Chi phí minh bạch, làm việc thực tế, không vẽ vời thuật ngữ.</p>
+      <div class="loc"><i class="fa-solid fa-location-dot"></i><span>Làm việc trực tiếp tại <b>Bắc Ninh (Bắc Giang cũ)</b> · Nhận freelance <b>toàn quốc</b></span></div>
+      <div class="btns">
+        <a class="btn b-zalo" data-zalo target="_blank" rel="noopener"><i class="fa-solid fa-comments"></i> Nhắn Zalo</a>
+        <a class="btn b-mess" data-mess target="_blank" rel="noopener"><i class="fa-brands fa-facebook-messenger"></i> Messenger</a>
+        <a class="btn b-call" data-call><i class="fa-solid fa-phone"></i> Gọi trực tiếp</a>
+      </div>
     </div>
-
-    <div class="contact-bar">
-      <a href="#" id="link-zalo" target="_blank" class="btn btn-zalo">
-        <i class="fa-solid fa-comments"></i> Nhắn Zalo
-      </a>
-      <a href="#" id="link-mess" target="_blank" class="btn btn-mess">
-        <i class="fa-brands fa-facebook-messenger"></i> Messenger
-      </a>
-      <a href="#" id="link-call" class="btn btn-call">
-        <i class="fa-solid fa-phone"></i> Gọi trực tiếp
-      </a>
+    <div class="avatar">
+      <!-- Thay avatar.jpg bằng ảnh chân dung thật của bạn (đặt cùng thư mục với index.html) -->
+      <img src="avatar.jpg" alt="Phạm Thanh Lưỡng" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="ph">PL</div>
+      <span class="tag">Facebook Ads Specialist</span>
     </div>
   </header>
 
-  <!-- NGÀNH HÀNG THẾ MẠNH -->
-  <section>
-    <h2><i class="fa-solid fa-store"></i> Kinh Nghiệm Đa Ngành Thực Tế</h2>
-    <div class="grid-3">
-      <div class="card">
-        <h3>Ăn Uống & Bánh Sinh Nhật</h3>
-        <p>Chạy tiếp cận & tin nhắn khoanh vùng bán kính quanh quán (1–5km). Đánh đúng khung giờ vàng để kéo khách ghé quán hoặc đặt ship ngay.</p>
-      </div>
-      <div class="card">
-        <h3>Thời Trang & Đồ Gia Dụng</h3>
-        <p>Chạy tin nhắn & chuyển đổi. Biết cách test mẫu nhanh, vít ngân sách khi gặp hàng hot, hạn chế tin nhắn rác và tối ưu tỷ lệ chốt đơn.</p>
-      </div>
-      <div class="card">
-        <h3>Xe Máy & Hàng Giá Trị Cao</h3>
-        <p>Chạy thu hút khách có nhu cầu mua thật quanh khu vực, lọc khách hỏi dạo, phối hợp tư vấn để khách để lại SĐT và ra cửa hàng xem trực tiếp.</p>
-      </div>
+  <div class="stats">
+    <div class="stat"><b>7<em>+</em></b><span>năm kinh nghiệm chạy quảng cáo</span></div>
+    <div class="stat"><b>~7<em>k</em></b><span>chi phí thấp nhất mỗi tin nhắn</span></div>
+    <div class="stat"><b>30–45</b><span>đơn/ngày ở cửa hàng thời trang</span></div>
+    <div class="stat"><b>0<em>đ</em></b><span>ăn chặn ngân sách quảng cáo</span></div>
+  </div>
+
+  <!-- NGÀNH HÀNG -->
+  <section id="nganh">
+    <div class="h2"><i class="fa-solid fa-store"></i><h2>Kinh nghiệm đa ngành thực tế</h2></div>
+    <div class="grid3">
+      <div class="card"><div class="ic"><i class="fa-solid fa-cake-candles"></i></div><h3>Ăn uống &amp; bánh sinh nhật</h3><p>Chạy tiếp cận và tin nhắn trong bán kính 1–5km quanh quán. Đánh đúng khung giờ vàng để kéo khách ghé quán hoặc đặt ship ngay.</p></div>
+      <div class="card"><div class="ic"><i class="fa-solid fa-shirt"></i></div><h3>Thời trang &amp; đồ gia dụng</h3><p>Test mẫu nhanh, tăng ngân sách khi gặp mẫu hot, hạn chế tin nhắn rác và tối ưu tỷ lệ chốt đơn.</p></div>
+      <div class="card"><div class="ic"><i class="fa-solid fa-motorcycle"></i></div><h3>Xe máy &amp; hàng giá trị cao</h3><p>Thu hút khách có nhu cầu mua thật quanh khu vực, lọc khách hỏi dạo, để khách để lại SĐT và ra cửa hàng xem trực tiếp.</p></div>
     </div>
   </section>
 
-  <!-- CASE STUDY -->
-  <section>
-    <h2><i class="fa-solid fa-chart-line"></i> Kết Quả Thực Tế Đã Triển Khai</h2>
-    
-    <div class="case-item">
-      <div class="case-header">
-        <span class="case-title">1. Tiệm Bánh Sinh Nhật & Đồ Ăn Vặt</span>
-        <span class="case-tag">Mục tiêu: Tin nhắn & Tiếp cận khu vực</span>
-      </div>
-      <ul class="case-details">
-        <li><strong>Bài toán:</strong> Tiệm mới mở ở khu vực huyện, ít người biết, ngày chỉ lác đác 2–3 đơn quen.</li>
-        <li><strong>Cách làm:</strong> Khoanh vùng bán kính 4km quanh tiệm, chạy bài giới thiệu các mẫu bánh hot trend kèm ưu đãi tặng nến/pháo, tập trung ngân sách vào khung giờ 9h–11h và 15h–18h.</li>
-        <li><strong>Kết quả:</strong> Ngân sách 150k/ngày thu về <span class="highlight-result">18–25 tin nhắn hỏi đặt bánh/ngày</span> (chi phí ~7.000đ/tin nhắn), doanh thu tăng gấp 3 lần sau 1 tháng.</li>
-      </ul>
-    </div>
+  <!-- KẾT QUẢ -->
+  <section id="ketqua">
+    <div class="h2"><i class="fa-solid fa-chart-line"></i><h2>Kết quả thực tế đã triển khai</h2></div>
 
-    <div class="case-item">
-      <div class="case-header">
-        <span class="case-title">2. Cửa Hàng Thời Trang & Đồ Gia Dụng</span>
-        <span class="case-tag">Mục tiêu: Tin nhắn & Chuyển đổi đơn hàng</span>
+    <article class="case">
+      <div class="big"><small>Chi phí mỗi tin nhắn</small><b>~7.000đ</b><span>18–25 tin nhắn đặt bánh/ngày</span></div>
+      <div>
+        <h3>Tiệm bánh sinh nhật &amp; đồ ăn vặt</h3>
+        <span class="chip">Mục tiêu: tin nhắn &amp; tiếp cận khu vực</span>
+        <ul>
+          <li><strong>Bài toán:</strong> Tiệm mới mở ở khu vực huyện, ít người biết, mỗi ngày chỉ 2–3 đơn quen.</li>
+          <li><strong>Cách làm:</strong> Khoanh vùng bán kính 4km quanh tiệm, chạy bài giới thiệu mẫu bánh hot trend kèm ưu đãi tặng nến/pháo, tập trung ngân sách vào khung 9h–11h và 15h–18h.</li>
+          <li><strong>Kết quả:</strong> Ngân sách 150k/ngày, <span class="ok">doanh thu tăng gấp 3 lần sau 1 tháng</span>.</li>
+        </ul>
       </div>
-      <ul class="case-details">
-        <li><strong>Bài toán:</strong> Tự chạy quảng cáo bị đắt, nhiều tin nhắn hỏi giá xong im lặng, tồn kho mẫu cũ.</li>
-        <li><strong>Cách làm:</strong> Cơ cấu lại nội dung bài đăng (quay video ngắn thực tế bằng điện thoại), tách nhóm test sản phẩm chủ lực và loại trừ tệp khách hay bom hàng.</li>
-        <li><strong>Kết quả:</strong> Giảm chi phí mỗi tin nhắn xuống <span class="highlight-result">14.000đ – 19.000đ</span>, duy trì đều 30–45 đơn/ngày với ngân sách 500k–700k/ngày.</li>
-      </ul>
-    </div>
+    </article>
 
-    <div class="case-item">
-      <div class="case-header">
-        <span class="case-title">3. Cửa Hàng Kinh Doanh Xe Máy</span>
-        <span class="case-tag">Mục tiêu: Tin nhắn & Khách ghé Showroom</span>
+    <article class="case">
+      <div class="big"><small>Đơn hàng mỗi ngày</small><b>30–45</b><span>Ngân sách 500k–700k/ngày</span></div>
+      <div>
+        <h3>Cửa hàng thời trang &amp; đồ gia dụng</h3>
+        <span class="chip">Mục tiêu: tin nhắn &amp; chuyển đổi đơn hàng</span>
+        <ul>
+          <li><strong>Bài toán:</strong> Tự chạy quảng cáo bị đắt, nhiều khách hỏi giá xong im lặng, tồn kho mẫu cũ.</li>
+          <li><strong>Cách làm:</strong> Làm lại nội dung bài đăng (quay video ngắn bằng điện thoại), tách nhóm test sản phẩm chủ lực, loại trừ tệp khách hay bom hàng.</li>
+          <li><strong>Kết quả:</strong> Chi phí mỗi tin nhắn giảm còn <span class="ok">14.000đ – 19.000đ</span>, duy trì đơn đều mỗi ngày.</li>
+        </ul>
       </div>
-      <ul class="case-details">
-        <li><strong>Bài toán:</strong> Cần kéo khách khu vực lân cận khu công nghiệp đến cửa hàng xem xe và làm thủ tục trả góp.</li>
-        <li><strong>Cách làm:</strong> Chạy quảng cáo bài viết báo giá lăn bánh minh bạch, hỗ trợ trả góp thủ tục nhanh, kết hợp hệ thống tự động báo tin nhắn về nhóm nhân viên tư vấn ngay lập tức.</li>
-        <li><strong>Kết quả:</strong> Thu về <span class="highlight-result">40–60 khách hỏi mua/ngày</span> (giá chỉ từ 10.000đ–15.000đ/tin nhắn), tăng rõ rệt lượng khách hẹn lịch ra cửa hàng.</li>
-      </ul>
-    </div>
-  </section>
+    </article>
 
-  <!-- CAM KẾT & QUY TRÌNH -->
-  <section>
-    <h2><i class="fa-solid fa-shield-halved"></i> Cam Kết Làm Việc Minh Bạch</h2>
-    <div class="process-list">
-      <div class="step-box">
-        <div class="step-num">Bước 01</div>
-        <h4>Xem Page Miễn Phí</h4>
-        <p>Kiểm tra Fanpage, sản phẩm và đối thủ khu vực của bạn trước khi nhận triển khai.</p>
+    <article class="case">
+      <div class="big"><small>Khách hỏi mua mỗi ngày</small><b>40–60</b><span>Chỉ 10.000đ–15.000đ/tin nhắn</span></div>
+      <div>
+        <h3>Cửa hàng kinh doanh xe máy</h3>
+        <span class="chip">Mục tiêu: tin nhắn &amp; khách ghé showroom</span>
+        <ul>
+          <li><strong>Bài toán:</strong> Cần kéo khách quanh khu công nghiệp đến cửa hàng xem xe và làm thủ tục trả góp.</li>
+          <li><strong>Cách làm:</strong> Chạy bài báo giá lăn bánh minh bạch, hỗ trợ trả góp nhanh, thiết lập tin nhắn tự động báo về nhóm nhân viên tư vấn ngay lập tức.</li>
+          <li><strong>Kết quả:</strong> <span class="ok">Lượng khách hẹn lịch ra cửa hàng tăng rõ rệt</span>.</li>
+        </ul>
       </div>
-      <div class="step-box">
-        <div class="step-num">Bước 02</div>
-        <h4>Tiền Chạy Minh Bạch</h4>
-        <p>Chạy trên tài khoản của khách, thẻ khách thanh toán thẳng cho Facebook. Tuyệt đối không ăn chặn ngân sách.</p>
-      </div>
-      <div class="step-box">
-        <div class="step-num">Bước 03</div>
-        <h4>Hỗ Trợ Nội Dung</h4>
-        <p>Tư vấn cách chụp ảnh, quay clip điện thoại hút khách và viết bài bán hàng đúng tâm lý người mua.</p>
-      </div>
-      <div class="step-box">
-        <div class="step-num">Bước 04</div>
-        <h4>Báo Cáo Dễ Hiểu</h4>
-        <p>Gửi số liệu tiền tiêu và số khách hỏi mua hàng ngày qua Zalo, nhìn là hiểu ngay.</p>
-      </div>
+    </article>
+
+    <div class="bars">
+      <h3>So sánh chi phí mỗi tin nhắn theo ngành</h3>
+      <p>Mức cao nhất trong từng case; thanh càng ngắn càng rẻ.</p>
+      <div class="row"><span>Tiệm bánh</span><div class="track"><div class="fill" style="width:37%"></div></div><em>~7.000đ</em></div>
+      <div class="row"><span>Xe máy</span><div class="track"><div class="fill" style="width:79%"></div></div><em>10–15.000đ</em></div>
+      <div class="row"><span>Thời trang &amp; gia dụng</span><div class="track"><div class="fill" style="width:100%"></div></div><em>14–19.000đ</em></div>
     </div>
   </section>
 
-  <!-- FORM ĐĂNG KÝ TƯ VẤN -->
-  <section style="border-bottom: none;">
-    <h2><i class="fa-solid fa-paper-plane"></i> Nhận Tư Vấn & Khám Page Miễn Phí</h2>
-    <p class="subtitle" style="margin-bottom: 16px;">Để lại thông tin bên dưới, tôi sẽ xem qua Fanpage của bạn và gửi 3 góp ý giúp bài đăng hút khách hơn (hoàn toàn miễn phí).</p>
-    
-    <div class="form-box">
+  <!-- QUY TRÌNH -->
+  <section id="quytrinh">
+    <div class="h2"><i class="fa-solid fa-shield-halved"></i><h2>Cam kết làm việc minh bạch</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Xem page miễn phí</h3><p>Kiểm tra Fanpage, sản phẩm và đối thủ khu vực của bạn trước khi nhận triển khai.</p></div>
+      <div class="step"><h3>Tiền chạy minh bạch</h3><p>Chạy trên tài khoản của khách, thẻ của khách thanh toán thẳng cho Facebook. Không ăn chặn ngân sách.</p></div>
+      <div class="step"><h3>Hỗ trợ nội dung</h3><p>Hướng dẫn chụp ảnh, quay clip bằng điện thoại và viết bài bán hàng đúng tâm lý người mua.</p></div>
+      <div class="step"><h3>Báo cáo dễ hiểu</h3><p>Gửi số tiền đã tiêu và số khách hỏi mua mỗi ngày qua Zalo, nhìn là hiểu ngay.</p></div>
+    </div>
+  </section>
+
+  <!-- CÔNG CỤ -->
+  <section>
+    <div class="h2"><i class="fa-solid fa-screwdriver-wrench"></i><h2>Công cụ sử dụng hằng ngày</h2></div>
+    <div class="tools">
+      <div class="tool"><i class="fa-brands fa-facebook"></i>Meta Ads Manager</div>
+      <div class="tool"><i class="fa-brands fa-facebook-messenger"></i>Tin nhắn tự động</div>
+      <div class="tool"><i class="fa-solid fa-chart-pie"></i>Báo cáo qua Zalo</div>
+      <div class="tool"><i class="fa-solid fa-video"></i>CapCut</div>
+      <div class="tool"><i class="fa-solid fa-palette"></i>Canva</div>
+      <div class="tool"><i class="fa-solid fa-pen-nib"></i>Viết bài bán hàng</div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="tuvan">
+    <div class="formbox">
+      <div>
+        <h2>Nhận tư vấn &amp; khám page miễn phí</h2>
+        <p style="color:var(--muted);font-size:.95rem">Để lại thông tin, tôi sẽ xem qua Fanpage của bạn và gửi 3 góp ý giúp bài đăng hút khách hơn. Hoàn toàn miễn phí.</p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i>Phản hồi qua Zalo sớm nhất</li>
+          <li><i class="fa-solid fa-check"></i>Không yêu cầu đưa mật khẩu hay thẻ</li>
+          <li><i class="fa-solid fa-check"></i>Không ràng buộc hợp đồng khi khám page</li>
+        </ul>
+      </div>
       <form id="leadForm">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">Tên của bạn *</label>
-            <input type="text" id="name" name="name" placeholder="VD: Anh Nam / Chị Lan" required>
-          </div>
-          <div class="form-group">
-            <label for="phone">Số điện thoại / Zalo *</label>
-            <input type="tel" id="phone" name="phone" placeholder="VD: 0987xxxxxx" required>
-          </div>
+        <div class="fr">
+          <div class="fg"><label for="name">Tên của bạn *</label><input id="name" required placeholder="VD: Anh Nam / Chị Lan"></div>
+          <div class="fg"><label for="phone">Số điện thoại / Zalo *</label><input id="phone" type="tel" required placeholder="VD: 0987xxxxxx"></div>
         </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="business">Ngành hàng đang kinh doanh</label>
-            <select id="business" name="business">
-              <option value="Ăn uống / Bánh sinh nhật">Ăn uống / Bánh sinh nhật</option>
-              <option value="Thời trang / Mỹ phẩm">Thời trang / Mỹ phẩm</option>
-              <option value="Đồ gia dụng / Nội thất">Đồ gia dụng / Nội thất</option>
-              <option value="Xe máy / Điện máy">Xe máy / Điện máy</option>
-              <option value="Dịch vụ / Spa / Khác">Dịch vụ / Spa / Ngành khác</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="fanpage">Link Fanpage (nếu có)</label>
-            <input type="text" id="fanpage" name="fanpage" placeholder="VD: fb.com/tiembanh...">
-          </div>
+        <div class="fr">
+          <div class="fg"><label for="business">Ngành hàng</label>
+            <select id="business"><option>Ăn uống / Bánh sinh nhật</option><option>Thời trang / Mỹ phẩm</option><option>Đồ gia dụng / Nội thất</option><option>Xe máy / Điện máy</option><option>Dịch vụ / Spa / Ngành khác</option></select></div>
+          <div class="fg"><label for="fanpage">Link Fanpage (nếu có)</label><input id="fanpage" placeholder="VD: fb.com/tiembanh..."></div>
         </div>
-
-        <div class="form-group">
-          <label for="note">Vấn đề cửa hàng đang gặp phải</label>
-          <textarea id="note" name="note" rows="3" placeholder="VD: Muốn chạy quanh khu vực quán, từng tự chạy nhưng ít khách..."></textarea>
-        </div>
-
-        <button type="submit" id="submitBtn" class="btn btn-primary">
-          <i class="fa-solid fa-check-circle"></i> Gửi Thông Tin Nhận Tư Vấn
-        </button>
+        <div class="fg"><label for="note">Vấn đề cửa hàng đang gặp</label><textarea id="note" rows="3" placeholder="VD: Muốn chạy quanh khu vực quán, từng tự chạy nhưng ít khách..."></textarea></div>
+        <button type="submit" id="submitBtn" class="btn b-red full"><i class="fa-solid fa-paper-plane"></i> Gửi thông tin nhận tư vấn</button>
       </form>
     </div>
   </section>
+
+  <footer>
+    <span>© 2026 Phạm Thanh Lưỡng. Bảo lưu mọi quyền.</span>
+    <span>Bắc Ninh (Bắc Giang cũ) · 0359.625.078 · luongpt.mkt@gmail.com</span>
+  </footer>
 </div>
 
-<!-- THANH LIÊN HỆ NHANH CỐ ĐỊNH BÊN DƯỚI -->
-<div class="floating-bar">
-  <a href="#" id="float-zalo" target="_blank" class="btn btn-zalo">
-    <i class="fa-solid fa-comments"></i> Zalo
-  </a>
-  <a href="#" id="float-mess" target="_blank" class="btn btn-mess">
-    <i class="fa-brands fa-facebook-messenger"></i> Messenger
-  </a>
-  <a href="#" id="float-call" class="btn btn-call">
-    <i class="fa-solid fa-phone"></i> Gọi ngay
-  </a>
+<div class="float">
+  <a class="btn b-zalo" data-zalo target="_blank" rel="noopener"><i class="fa-solid fa-comments"></i> Zalo</a>
+  <a class="btn b-mess" data-mess target="_blank" rel="noopener"><i class="fa-brands fa-facebook-messenger"></i> Messenger</a>
+  <a class="btn b-call" data-call><i class="fa-solid fa-phone"></i> Gọi ngay</a>
 </div>
-
-<!-- THÔNG BÁO XANH LÁ -->
-<div id="toast">Đã gửi thông tin thành công! Tôi sẽ liên hệ lại qua Zalo sớm nhất.</div>
+<div id="toast" role="status"></div>
 
 <script>
-  // ==========================================
-  // CẤU HÌNH THÔNG TIN CÁ NHÂN CỦA BẠN TẠI ĐÂY
-  // ==========================================
-  const CONFIG = {
-    phone: "0359625078", // Thay bằng SĐT của bạn
-    zaloLink: "https://zalo.me/0359625078", // Thay bằng link Zalo của bạn
-    messLink: "https://m.me/emluong.chayads", // Thay bằng link Messenger của bạn
-    googleScriptURL: "https://script.google.com/macros/s/AKfycbyRxVAQA1Ui_cv5sDrNj3Qw7v5fQei-ih3AOZoOsTep20cNbii5xafB7p46z9O0eA/exec"
+const CONFIG = {
+  phone: "0359625078",
+  zaloLink: "https://zalo.me/0359625078",
+  messLink: "https://m.me/emluong.chayads",
+  googleScriptURL: "https://script.google.com/macros/s/AKfycbyRxVAQA1Ui_cv5sDrNj3Qw7v5fQei-ih3AOZoOsTep20cNbii5xafB7p46z9O0eA/exec"
+};
+document.querySelectorAll("[data-zalo]").forEach(a => a.href = CONFIG.zaloLink);
+document.querySelectorAll("[data-mess]").forEach(a => a.href = CONFIG.messLink);
+document.querySelectorAll("[data-call]").forEach(a => a.href = "tel:" + CONFIG.phone);
+
+function showToast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 4000);
+}
+
+document.getElementById("leadForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const btn = document.getElementById("submitBtn"), old = btn.innerHTML;
+  btn.disabled = true;
+  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang gửi...';
+  const payload = {
+    name: name.value.trim(), phone: phone.value.trim(), business: business.value,
+    fanpage: fanpage.value.trim(), note: note.value.trim()
   };
-
-  // Gắn link tự động cho các nút liên hệ
-  document.getElementById("link-zalo").href = CONFIG.zaloLink;
-  document.getElementById("float-zalo").href = CONFIG.zaloLink;
-  document.getElementById("link-mess").href = CONFIG.messLink;
-  document.getElementById("float-mess").href = CONFIG.messLink;
-  document.getElementById("link-call").href = "tel:" + CONFIG.phone;
-  document.getElementById("float-call").href = "tel:" + CONFIG.phone;
-
-  // Hàm hiển thị thông báo màu xanh lá
-  function showToast(message) {
-    const toast = document.getElementById("toast");
-    toast.textContent = message;
-    toast.classList.add("show");
-    setTimeout(() => {
-      toast.classList.remove("show");
-    }, 4000);
-  }
-
-  // Xử lý gửi Form về Google Sheet
-  document.getElementById("leadForm").addEventListener("submit", function(e) {
-    e.preventDefault();
-    
-    const btn = document.getElementById("submitBtn");
-    const originalText = btn.innerHTML;
-    btn.disabled = true;
-    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang gửi...';
-
-    const payload = {
-      name: document.getElementById("name").value.trim(),
-      phone: document.getElementById("phone").value.trim(),
-      business: document.getElementById("business").value,
-      fanpage: document.getElementById("fanpage").value.trim(),
-      note: document.getElementById("note").value.trim()
-    };
-
-    fetch(CONFIG.googleScriptURL, {
-      method: "POST",
-      mode: "no-cors", // Tránh lỗi CORS khi gọi Google Apps Script từ GitHub Pages
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify(payload)
-    })
-    .then(() => {
-      showToast("Đã gửi thông tin thành công! Tôi sẽ liên hệ lại với bạn sớm.");
-      document.getElementById("leadForm").reset();
-    })
-    .catch((err) => {
-      alert("Có lỗi xảy ra, bạn vui lòng nhắn trực tiếp qua Zalo giúp mình nhé!");
-      console.error(err);
-    })
-    .finally(() => {
-      btn.disabled = false;
-      btn.innerHTML = originalText;
-    });
-  });
+  fetch(CONFIG.googleScriptURL, {
+    method: "POST", mode: "no-cors",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify(payload)
+  })
+  .then(() => { showToast("Đã gửi thông tin thành công! Tôi sẽ liên hệ lại qua Zalo sớm nhất."); this.reset(); })
+  .catch(() => alert("Có lỗi xảy ra, bạn vui lòng nhắn trực tiếp qua Zalo giúp mình nhé!"))
+  .finally(() => { btn.disabled = false; btn.innerHTML = old; });
+});
 </script>
-
 </body>
 </html>
